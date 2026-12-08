@@ -2,7 +2,7 @@ package com.gustavolobo95.bff;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-// Teste proteção de branch.
+// Segundo teste proteção de branch.
 @SpringBootApplication
 public class BffApplication {
 
